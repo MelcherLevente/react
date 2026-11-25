@@ -1,35 +1,8 @@
-function Header(){
-  return(
-    <>
-      <h1 style={{color:"red"}} >Tanulói kurzuskatalógus</h1>
-      <hr />
-    </>
-  )
-}
+import Header from "./components/Header"
+import StudentList from "./components/StudentList"
+import Footer from "./components/Footer"
+import { Copy } from "./components/Footer"
 
-function StudentCard(){
-  return (
-    <div>
-      <h1>Melcher Levente</h1>
-      <h2>Programozó</h2>
-      <h3>Angol</h3>
-    </div>
-  )
-}
-
-function Footer(){
-  return <p>@ 2026 Frontend</p>
-}
-
-function StudentList(){
-  return(
-    <div>
-      <StudentCard />
-      <StudentCard />
-      <StudentCard />
-    </div>
-  )
-}
 
 export default function App(){
   return (
@@ -37,6 +10,7 @@ export default function App(){
       <Header />
       <StudentList />
       <Footer />
+      <Copy />
     </main>
   )
 }
