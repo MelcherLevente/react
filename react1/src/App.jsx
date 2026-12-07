@@ -1,19 +1,68 @@
-import Header from "./components/Header"
-import StudentList from "./components/StudentList"
-import Footer from "./components/Footer"
-import { Copy } from "./components/Footer"
 
 
-export default function App(){
-  return (
-    <main>
-      <Header />
-      <StudentList />
-      <Footer />
-      <Copy />
-    </main>
-  )
-}
+
+
+// import './App.css'
+
+// function Product({name, CPU, GPU, RAM, storage}){
+//   return (
+//     <div className="product">
+//       <h1>{name}</h1>
+//       <h2>{CPU}</h2>
+//       <h2>{GPU}</h2>
+//       <h5>{RAM}</h5>
+//       <p>{storage}</p>
+//     </div>
+//   )
+// }
+
+// export default function ProductList(){
+//   return(
+//     <div>
+//       <Product name="pc1" CPU="cpu1" GPU="gpu1" RAM="ram1" storage="storage1"/>
+//       <Product name="pc2" CPU="cpu2" GPU="gpu2" RAM="ram2" storage="storage2"/>    
+//       <Product name="pc3" CPU="cpu3" GPU="gpu3" RAM="ram3" storage="storage3"/>
+//     </div>
+//   )
+// }
+
+
+// function StudentCard({name, className, profession}){
+//   return (
+//     <div>
+//       <h2>{name}</h2>
+//       <h3>{className}</h3>
+//       <p>{profession}</p>
+//     </div>
+//   )
+// }
+
+// export default function StudentList(){
+//   return (
+//     <div>
+//       <StudentCard name="Kiss Péter" className="10.E" profession="Logisztika"/>
+//       <StudentCard name="Nagy Anna" className="12.A" profession="Informatika"/>
+//       <StudentCard name="Tóth Attila" className="9.C" profession="Pénzügy"/>
+//     </div>
+//   )
+// }
+
+// import Header from "./components/Header"
+// import StudentList from "./components/StudentList"
+// import Footer from "./components/Footer"
+// import { Copy } from "./components/Footer"
+
+
+// export default function App(){
+//   return (
+//     <main>
+//       <Header />
+//       <StudentList />
+//       <Footer />
+//       <Copy />
+//     </main>
+//   )
+// }
 
 
 
