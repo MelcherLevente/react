@@ -1,0 +1,31 @@
+#StudentCards{
+  display: flex;
+}
+
+.StudentCard{
+  width: 20%;
+  background-color: darkblue;
+  margin: 10px;
+  padding: 5px ;
+  border-radius: 10px;
+}
+
+#CourseCard{
+  width: 40%;
+  background-color: darkgreen;
+  margin: 15px;
+  padding: 5px;
+  border-radius: 10px;
+}
+
+h2, p{
+  color: whitesmoke;
+}
+
+main{
+  justify-items: center;
+}
+
+#Footer p{
+  color: blueviolet;
+}
