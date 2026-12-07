@@ -1,5 +1,42 @@
+// import StudentCard from './components/StudentCard'
+
+// export default function App(){
+//   <StudentCard name="kissp" github={true}/>
+// }
+
+// import Login from './components/Login'
+
+// export default function App(){
+//   return <Login isLoggedIn={false}/>
+// }
+
+// import AgeCheck from "./components/AgeCheck";
+
+// export default function App(){
+//   return <AgeCheck kor={15}/>
+// }
 
 
+// import AdminPanel from './components/AdminPanel'
+
+// export default function App(){
+//   return <AdminPanel isAdmin={true}/>
+// }
+
+
+// import Student from './components/Student'
+
+// export default function App(){
+//   return <Student name="Kiss Péter" present={false}/>
+// }
+
+
+
+// import UserStatus from './components/UserStatus'
+
+// export default function App(){
+//   return <UserStatus status={false}/>
+// }
 
 
 // import './App.css'
