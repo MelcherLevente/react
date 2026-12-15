@@ -1,12 +1,9 @@
 import { students } from "../data/students";
 import StudentCard from "./StudentCard";
 
-// let students = []
-// students.forEach(student => {
-//     name: student.name,
+let students = students.map()
 
-// });
-let skillsTomb = ['python', 'js']
+let skillsTomb = ['python', 'js'] //test
 export default function StudentList(){
     return (
         <StudentCard name="a"
@@ -15,7 +12,7 @@ export default function StudentList(){
         github="abc"
         image="../images/student1.jpg"
         skills={skillsTomb}
-        active={true}>
+        active={true}> 
 
         </StudentCard>
     )
