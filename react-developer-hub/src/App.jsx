@@ -1,7 +1,12 @@
 import Header from './Components/Header'
+import StudentList from './Components/StudentList'
 
 export default function App(){
   return (
-    <Header />
+    <main>
+      <Header />
+      <StudentList />
+    </main>
+
   )
 }
