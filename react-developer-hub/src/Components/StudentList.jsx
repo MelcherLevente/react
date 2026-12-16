@@ -1,19 +1,21 @@
 import { students } from "../data/students";
 import StudentCard from "./StudentCard";
 
-let students = students.map()
-
-let skillsTomb = ['python', 'js'] //test
 export default function StudentList(){
     return (
-        <StudentCard name="a"
-        grade="8.A"
-        age="16"
-        github="abc"
-        image="../images/student1.jpg"
-        skills={skillsTomb}
-        active={true}> 
-
-        </StudentCard>
+        <section className="flex flex-row gap-x-5 place-content-center">
+            {students.map(student =>
+                <StudentCard key={student.id}
+                name={student.name}
+                grade={student.className}
+                age={student.age}
+                github={student.github}
+                image={student.image}
+                skills={student.skills}
+                active={student.active}
+                />
+            )}
+        </section>
+        
     )
 }
